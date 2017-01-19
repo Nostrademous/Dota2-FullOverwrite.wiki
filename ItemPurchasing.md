@@ -13,6 +13,9 @@ Note that you do not have to provide a complete table for each role.
 The roles are generated at the beginning of a match, so keep that in mind.  
 If Antimage only has a support path he might not buy any items!
 
+**Support items such as courier and wards are being bought automatically,  
+so there is no need to add that to the starting items (unless you want several couriers).**
+
 The last step is to fill the tables with life, you need to specifiy:
 * Which items should be bought with starting gold or early into the game; **StartingItems**
 * Which items are utility items, such as raindrops or flasks; **UtilityItems**
