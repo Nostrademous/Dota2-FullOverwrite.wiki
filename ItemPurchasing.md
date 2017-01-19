@@ -1,3 +1,5 @@
+**This is approximately how it is going to work and part of a later update!!**
+
 To create item purchasing logic for a hero it is necessary to first create a file named item_purchase_HeroName.
 
 In the newly created file both items.lua and item_purchase_generic_test.lua need to be integrated.  
@@ -89,6 +91,7 @@ with the purchase tables (yes, even the ones that are empty!).
 
 The following code is an empty item purchase file which only  
 needs to be filled with the purchase paths and the name of the hero:
+
 ```lua
 local items = require( GetScriptDirectory().."/items" )
 local item_purchase = require( GetScriptDirectory().."/item_purchase_generic_test" )
