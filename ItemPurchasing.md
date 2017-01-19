@@ -1,5 +1,3 @@
-**This is approximately how it is going to work and part of a later update!!**
-
 To create item purchasing logic for a hero it is necessary to first create a file named item_purchase_HeroName.
 
 In the newly created file both items.lua and item_purchase_generic_test.lua need to be integrated.  
@@ -93,26 +91,76 @@ The following code is an empty item purchase file which only
 needs to be filled with the purchase paths and the name of the hero:
 
 ```lua
-local items = require( GetScriptDirectory().."/items" )
 local item_purchase = require( GetScriptDirectory().."/item_purchase_generic_test" )
 
-local ItemsToBuyAsHardCarry = {}
+--[[
+This is an example of how the tables have to be set up.
+Copy the structure into any table you want to use (mid, offlane..)
+You can look up the item strings in items.lua
+--]]
+local ItemsToBuyAsHardCarry = {
+  StartingItems = {
+  },
+  UtilityItems = {
+  },
+  CoreItems = {
+  },
+  ExtensionItems = {
+    {
+    },
+    {
+    }
+  }
+}
 local ItemsToBuyAsMid = {}
 local ItemsToBuyAsOfflane = {}
 local ItemsToBuyAsSupport = {}
 local ItemsToBuyAsJungler = {}
 local ItemsToBuyAsRoamer = {}
 
-ToBuy = item_purchase:new(ItemsToBuyAsHardCarry,
-                          ItemsToBuyAsMid,
-                          ItemsToBuyAsOfflane,
-                          ItemsToBuyAsSupport,
-                          ItemsToBuyAsJungler,
-                          ItemsToBuyAsRoamer)
+ToBuy = item_purchase:new()
+
+function ToBuy:new(o)
+	o = o or item_purchase:new(o)
+	setmetatable(o, self)
+	self.__index = self
+	return o
+end
+
+local myPurchaseOrder = {}
+local myBoughtItems = {}
+local myStartingItems = {}
+local myUtilityItems = {}
+local myCoreItems = {}
+local myExtensionItems = {
+	OffensiveItems = {},
+	DefensiveItems = {}
+}
+
+local Init = false
+
+myBuy = ToBuy:new()
+
+myBuy.PurchaseOrder = myPurchaseOrder
+myBuy.BoughtItems = myBoughtItems
+myBuy.StartingItems = myStartingItems
+myBuy.UtilityItems = myUtilityItems
+myBuy.CoreItems = myCoreItems
+myBuy.ExtensionItems = myExtensionItems
 
 function ItemPurchaseThink()
 	local npcBot = GetBot()
 
-	ToBuy:Think(npcBot)
+	if not Init then
+		amBuy:InitTable(ItemsToBuyAsHardCarry,
+                        ItemsToBuyAsMid,
+                        ItemsToBuyAsOfflane,
+                        ItemsToBuyAsSupport,
+                        ItemsToBuyAsJungler,
+                        ItemsToBuyAsRoamer)
+		Init = true
+	end
+
+	amBuy:Think(npcBot)
 end
 ```
