@@ -69,7 +69,7 @@ local ItemsToBuyAsHardCarry = {
 
 
 The item names have to be the ones stated in items.lua.  
-You can add single items (stout shiel) or the "crafted" items (poor man's shield),  
+You can add single items (stout shield) or the "crafted" items (poor man's shield),  
 you do not have to add every single part of the item to your table.
 
 ```lua
@@ -87,8 +87,9 @@ local ItemsToBuyAsHardCarry = {
 }
 ```
 
-The last thing to do is to create a new instance of the generic item purchase class  
-with the purchase tables (yes, even the ones that are empty!).
+The last thing to do is to create a new instance of the generic item purchase class,  
+then create an init function for that instance (second layer, otherwise there will be hereditary problems).  
+Create a new instance of that buy class and set the tables of that instance to our local versions of them.
 
 The following code is an empty item purchase file which only  
 needs to be filled with the purchase paths and the name of the hero:
