@@ -4,14 +4,14 @@ Every stack starts with the action ACTION_IDLE inserted as the bottom-most actio
 
 Actions are put onto the stack by _Determine_XYZ_ functions. Currently the Determine Functons are (in order of priority from highest to lowest):  
 1 **Determine_AmISafe()** - checks if we need to retreat (for various reasons: creep dmg, tower dmg, enemy hero dmg, perceived enemy hero dmg against us based on stuns they have and how much dmg they could do during that period).  
-2 **Determine_ShouldIFight()** - check if we have the upper hand at the current moment in our local environment (aka - could we kill an enemy near us in a short, 4 seconds, period of time if we use all our skills)  
-3 **Determine_ShouldGetRune()** - check if we should pick up a rune. Currently only returns true if we see a rune within 1000 units of distance from us as being available for pickup; no pathing or logic currently exists to get within that distance at any specific time  
-4 **Determine_DoAlliesNeedHelp()** -  
-5 **Determine_ShouldTeamRoshan()** -  
-6 **Determine_ShouldIPushLane()** -  
-7 **Determine_ShouldIDefendLane()** -  
-8 **Determine_ShouldRoam()** -  
-9 **Determine_ShouldJungle()** -  
-10 **Determine_ShouldWard()** -  
-11 **Determine_ShouldLane()** -  
-12 **Determine_WhereToMove()** -  
+1 **Determine_ShouldIFight()** - check if we have the upper hand at the current moment in our local environment (aka - could we kill an enemy near us in a short, 4 seconds, period of time if we use all our skills)  
+1 **Determine_ShouldGetRune()** - check if we should pick up a rune. Currently only returns true if we see a rune within 1000 units of distance from us as being available for pickup; no pathing or logic currently exists to get within that distance at any specific time  
+1 **Determine_DoAlliesNeedHelp()** -  
+1 **Determine_ShouldTeamRoshan()** -  
+1 **Determine_ShouldIPushLane()** -  
+1 **Determine_ShouldIDefendLane()** -  
+1 **Determine_ShouldRoam()** -  
+1 **Determine_ShouldJungle()** -  
+1 **Determine_ShouldWard()** -  
+1 **Determine_ShouldLane()** -  
+1 **Determine_WhereToMove()** -  
