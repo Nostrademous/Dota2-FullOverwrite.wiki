@@ -151,19 +151,20 @@ myBuy.UtilityItems = myUtilityItems
 myBuy.CoreItems = myCoreItems
 myBuy.ExtensionItems = myExtensionItems
 
+myBuy.ItemsToBuyAsHardCarry = ItemsToBuyAsHardCarry
+myBuy.ItemsToBuyAsMid = ItemsToBuyAsMid
+myBuy.ItemsToBuyAsOfflane = ItemsToBuyAsOfflane
+myBuy.ItemsToBuyAsSupport = ItemsToBuyAsSupport
+myBuy.ItemsToBuyAsJungler = ItemsToBuyAsJungler
+myBuy.ItemsToBuyAsRoamer = ItemsToBuyAsRoamer
+
 function ItemPurchaseThink()
 	local npcBot = GetBot()
 
 	if not Init then
-		amBuy:InitTable(ItemsToBuyAsHardCarry,
-                        ItemsToBuyAsMid,
-                        ItemsToBuyAsOfflane,
-                        ItemsToBuyAsSupport,
-                        ItemsToBuyAsJungler,
-                        ItemsToBuyAsRoamer)
-		Init = true
-	end
+          init = myBuy:InitTable()
+        end
 
-	amBuy:Think(npcBot)
+	myBuy:Think(npcBot)
 end
 ```
