@@ -159,12 +159,12 @@ myBuy.ItemsToBuyAsJungler = ItemsToBuyAsJungler
 myBuy.ItemsToBuyAsRoamer = ItemsToBuyAsRoamer
 
 function ItemPurchaseThink()
-	local npcBot = GetBot()
+    local npcBot = GetBot()
 
-	if not Init then
-          init = myBuy:InitTable()
-        end
+    if not Init then
+      init = myBuy:InitTable()
+    end
 
-	myBuy:Think(npcBot)
+    myBuy:Think(npcBot)
 end
 ```
