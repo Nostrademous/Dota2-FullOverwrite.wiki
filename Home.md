@@ -1,5 +1,5 @@
 Welcome to the Dota2-FullOverwrite wiki!
-* [How To Test & Develop The Bots](https://github.com/Nostrademous/Dota2-FullOverwrite/wiki/Approach-for-Debugging-Bots)
+* [[How To Test & Develop The Bots|Workflow for Debugging Bots]
 
 * [Understanding the Action Stack](https://github.com/Nostrademous/Dota2-FullOverwrite/wiki/ActionStack)
 
