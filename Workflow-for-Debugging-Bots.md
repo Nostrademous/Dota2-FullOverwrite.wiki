@@ -14,13 +14,13 @@
 * Make it private (give it a name and a password and set lobby visibility to unlisted)
 * Allow cheats by clicking the box
 * Under Advanced Lobby Settings
-** Change Radiant and Dire Difficulty to Unfair
-** Select Fill Empty Slots with Bots
-** Select your bots "Local dev script" under Radiant or Dire bots and Select whatever the other bots are that you want to use.
+* * Change Radiant and Dire Difficulty to Unfair
+* * Select Fill Empty Slots with Bots
+* * Select your bots "Local dev script" under Radiant or Dire bots and Select whatever the other bots are that you want to use.
 * Unassign yourself from a team
 * Start the game
 
 ## In Game Testing Quality of Life Adjustments
 * With Console Open ('\')
-** enable sv_cheats 1
-** use 'host_timescale x.y' to speed up or slow down gameplay so you don't have to watch it all at normal speed
+* * enable sv_cheats 1
+* * use 'host_timescale x.y' to speed up or slow down gameplay so you don't have to watch it all at normal speed
