@@ -6,7 +6,7 @@
 * On the General Tab, select Set Launch Options.
 * Add the text inside the quotes to the options: "-console -condebug"
 * Create this folder: C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\scripts\vscripts\bots
-* Place your bot code there (Usually by directly git checkout-ing into that directory)
+* Place your bot code in a special folder <Dota Game install Dir>\game\scripts\vscripts\bots (e.g D:\SteamLibrary\steamapps\common\dota 2 beta\game\dota\scripts\vscripts); Usually by directly git cloning into that directory.  E.G. git clone git@github.com:Nostrademous/Dota2-FullOverwrite.git bots
 
 ## Setting up a bot game to test your bots
 * Start a lobby
