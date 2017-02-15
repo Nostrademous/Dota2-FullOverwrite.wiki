@@ -6,13 +6,21 @@
 * On the General Tab, select Set Launch Options.
 * Add the text inside the quotes to the options: "-console -condebug"
 * Create this folder: C:\Program Files (x86)\Steam\steamapps\common\dota 2 beta\game\dota\scripts\vscripts\bots
-* Place your bot code in a special folder <<Dota Game install Dir>>\game\scripts\vscripts\bots (e.g D:\SteamLibrary\steamapps\common\dota 2 beta\game\dota\scripts\vscripts); Usually by directly git cloning into that directory.  E.G. git clone git@github.com:Nostrademous/Dota2-FullOverwrite.git bots
+* Place your bot code in a special folder "Dota Game install Dir"\game\scripts\vscripts\bots (e.g D:\SteamLibrary\steamapps\common\dota 2 beta\game\dota\scripts\vscripts); Usually by directly git cloning into that directory.  E.G. git clone git@github.com:Nostrademous/Dota2-FullOverwrite.git bots
 
 ## Setting up a bot game to test your bots
 * Start a lobby
+* Set server location to Local Host
 * Make it private (give it a name and a password and set lobby visibility to unlisted)
 * Allow cheats by clicking the box
 * Under Advanced Lobby Settings
 ** Change Radiant and Dire Difficulty to Unfair
+** Select Fill Empty Slots with Bots
 ** Select your bots "Local dev script" under Radiant or Dire bots and Select whatever the other bots are that you want to use.
+* Unassign yourself from a team
+* Start the game
 
+## In Game Testing Quality of Life Adjustments
+* With Console Open ('\')
+** enable sv_cheats 1
+** use 'host_timescale x.y' to speed up or slow down gameplay so you don't have to watch it all at normal speed
