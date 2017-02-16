@@ -21,7 +21,8 @@
         -- Exercise individual Hero think at every frame (if possible).
         -- HeroThink() will check assignments from TeamThink()
         -- for that individual Hero that it should perform, if any.
-        return HeroThink()
+        local bot = GetBot()
+        return HeroThink(bot)
     end
 
     function TeamThink()
