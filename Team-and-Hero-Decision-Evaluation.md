@@ -108,7 +108,7 @@
         evaluatedDesireValue = ConsiderAttacking(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_FIGHT
         end
         
         -- Which Heroes should be present for Shrine heal is made at Team level.
@@ -116,7 +116,7 @@
         evaluatedDesireValue = ConsiderShrine(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_SHRINE
         end
         
         -- Determine if we should retreat. Team Fight Assignements can 
@@ -127,7 +127,7 @@
         evaluatedDesireValue = ConsiderRetreating(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_RETREAT
         end
         
         -- If we really want to Attack, Use Shrine or Retreat ( >= 0.75 ); 
@@ -142,7 +142,7 @@
         evaluatedDesireValue = ConsiderSecretAndSideShop(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_SPECIALSHOP
         end
         
         -- The decision is made at Team level. 
@@ -151,7 +151,7 @@
         evaluatedDesireValue = ConsiderPushingLane(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_PUSHLANE
         end
         
         -- The decision is made at Team level.
@@ -160,7 +160,7 @@
         evaluatedDesireValue = ConsiderDefendingLane(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_DEFENDLANE
         end
         
         -- This is a localized lane decision. An ally defense can turn into an 
@@ -170,7 +170,7 @@
         evaluatedDesireValue = ConsiderDefendingAlly(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_DEFENDALLY
         end
         
         -- Roaming decision are made at the Team level to keep all relevant
@@ -179,7 +179,7 @@
         evaluatedDesireValue = ConsiderRoam(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_ROAM
         end
         
         -- The decision if and who should get Rune is made Team wide.
@@ -187,7 +187,7 @@
         evaluatedDesireValue = ConsiderRune(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_RUNEPICKUP
         end
         
         -- The decision to Roshan is done in TeamThink().
@@ -195,7 +195,7 @@
         evaluatedDesireValue = ConsiderRoshan(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_ROSHAN
         end
         
         -- Farming assignments are made Team Wide.
@@ -203,7 +203,7 @@
         evaluatedDesireValue = ConsiderFarm(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_FARM
         end
         
         -- Laning assignments are made Team Wide for Pushing & Defending.
@@ -212,7 +212,7 @@
         evaluatedDesireValue = ConsiderLaning(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_LANING
         end
         
         -- Warding is done on a per-lane basis. This evaluates if this Hero
@@ -220,7 +220,7 @@
         evaluatedDesireValue = ConsiderWarding(bot)
         if evaluatedDesireValue > highestDesireValue then
             highestDesireValue = evaluatedDesireValue
-            highestDesireMode = constants.MODE_EVADE
+            highestDesireMode = constants.MODE_WARD
         end
         
         return highestDesireMode
