@@ -24,5 +24,6 @@
 
 ## In Game Testing Quality of Life Adjustments
 * With Console Open ('\')
-    * enable sv_cheats 1
+    * enable cheats by typing 'sv_cheats 1'
     * use 'host_timescale x.y' to speed up or slow down gameplay so you don't have to watch it all at normal speed
+    * for other cheats in console see: [Console Cheat Commands](http://dota2.gamepedia.com/Cheats#Cheat_Commands)
