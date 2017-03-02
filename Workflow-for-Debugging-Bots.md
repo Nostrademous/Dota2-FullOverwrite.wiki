@@ -27,3 +27,10 @@
     * enable cheats by typing 'sv_cheats 1'
     * use 'host_timescale x.y' to speed up or slow down gameplay so you don't have to watch it all at normal speed
     * for other cheats in console see: [Console Cheat Commands](http://dota2.gamepedia.com/Cheats#Cheat_Commands)
+
+## Code modules for debugging
+* The "debugging.lua" module simplifies the usage of the API's DebugDraw* functions, by saving the debug data and calling the needed API functions every frame.
+    * `SetBotState(bot, line, text)`: writes `text` in `line` (1<=`line`<=2) of the `bot`'s status field
+    * `SetTeamState(category, line, text)`: writes `text` in `line` (1<=`line`<=6) of the `category`'s status field
+    * `DrawCircle(name, center, r, g, b, radius)`: draws a filled circle at the `center` vector and size `radius`. Color will be rgb(`r`,`g`,`b`). The name is used for updating/deleting.
+    * `DeleteCircle(name)`: deletes the circle with the given `name`
